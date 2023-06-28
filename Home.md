@@ -1,1 +1,1 @@
-Welcome to the mint-panda-recipe-app wiki!
+[Design](https://www.figma.com/file/5QqSUnG7Xus1RSWr0VQ9yL/MVP-Design?type=design&node-id=0%3A1&mode=design&t=Zxm61qOTMUxUdCFX-1) | [Brainstorm](https://www.figma.com/file/nmS0FFEvdBdMx9bo6jj67Y/Brainstorming?type=whiteboard&t=Zxm61qOTMUxUdCFX-1)
